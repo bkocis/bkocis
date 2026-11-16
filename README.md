@@ -4,18 +4,14 @@ Hi,👋!
 
 **Community:** 41 stars • 15 forks • 161 repositories
 
-**Recent Activity:** 1 commit from 1 contributor across 1 repository
-**Date Range:** November 02, 2026 to November 09, 2026
+**Recent Activity:** 2 commits from 1 contributor across 2 repositories
+**Date Range:** November 09, 2026 to November 16, 2026
 
 **Latest Changes:**
 
-**Recently Starred:** 6 repositories in the past month
+**Recently Starred:** 2 repositories in the past month
 - [riazosama/headunit-carplay](https://github.com/riazosama/headunit-carplay) - Turn on the Apple CarPlay your Android head unit already shipped with (Autochips AC8257). Wired over USB, experimental wireless. Uses the unit's genuine MFi chip; nothing forged.
 - [google-research/harness2](https://github.com/google-research/harness2)
-- [lcoutodemos/clui-cc](https://github.com/lcoutodemos/clui-cc) - Clui CC — Command Line User Interface for Claude Code
-- [lcoutodemos/chums](https://github.com/lcoutodemos/chums) - Talk to Claude Code and Codex agents from an Apple Watch and an iPhone. Each agent is a character on the watch.
-- [666ghj/MiroFish](https://github.com/666ghj/MiroFish) - A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物
-- [masoudhassani/river_raid](https://github.com/masoudhassani/river_raid) - recreation of river raid, the famous atari 2600 game in python
 
 <details>
   
