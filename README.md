@@ -4,14 +4,13 @@ Hi,👋!
 
 **Community:** 41 stars • 15 forks • 161 repositories
 
-**Recent Activity:** 2 commits from 1 contributor across 2 repositories
-**Date Range:** November 09, 2026 to November 16, 2026
+**Recent Activity:** 1 commit from 1 contributor across 1 repository
+**Date Range:** November 16, 2026 to November 23, 2026
 
 **Latest Changes:**
 
-**Recently Starred:** 2 repositories in the past month
+**Recently Starred:** 1 repository in the past month
 - [riazosama/headunit-carplay](https://github.com/riazosama/headunit-carplay) - Turn on the Apple CarPlay your Android head unit already shipped with (Autochips AC8257). Wired over USB, experimental wireless. Uses the unit's genuine MFi chip; nothing forged.
-- [google-research/harness2](https://github.com/google-research/harness2)
 
 <details>
   
