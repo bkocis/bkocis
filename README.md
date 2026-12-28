@@ -4,12 +4,16 @@ Hi,👋!
 
 **Community:** 41 stars • 16 forks • 162 repositories
 
-**Recent Activity:** 5 commits from 3 contributors across 4 repositories
-**Date Range:** December 14, 2026 to December 21, 2026
+**Recent Activity:** 16 commits from 3 contributors across 3 repositories
+**Date Range:** December 21, 2026 to December 28, 2026
 
 **Latest Changes:**
 - [android_a3](https://github.com/bkocis/android_a3)
-small test apps for my old phone  (first app PhoneLevel, first commit)
+small test apps for my old phone  (fixing manu and game selection, sonnenPerlenSpeil, adding hands to the BuegelperlenSpiel)
+
+**Recently Starred:** 2 repositories in the past month
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) - Master programming by recreating your favorite technologies from scratch.
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 
 <details>
   
